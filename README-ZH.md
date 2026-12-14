@@ -516,6 +516,9 @@ NFC使用Android通用NFC模块，具体介绍可参考[Android NFC](https://dev
 - [MifareClassicTool](https://github.com/ikarus23/MifareClassicTool)
 - [EMV-NFC-Paycard-Enrollment](https://github.com/devnied/EMV-NFC-Paycard-Enrollment)
 
+## 双屏异显
+支持双屏异显的设备可参考 [Dual-Screen Different Display](DualScreen/DualScreenAppDevelopmentGuide.md)
+
 ## Q&A
 1. 使用AGP8.0+ 或者报错 `Unresolved reference: IPrinterService`, `java.lang.NullPointerException: Attempt to invoke interface method 'int net.nyx.printerservice.print.IPrinterService.printText(java.lang.String, net.nyx.printerservice.print.PrintTextFormat)' on a null object reference`
 

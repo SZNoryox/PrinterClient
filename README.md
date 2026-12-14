@@ -516,6 +516,10 @@ Card reading can refer to the following projects
 - [MifareClassicTool](https://github.com/ikarus23/MifareClassicTool)
 - [EMV-NFC-Paycard-Enrollment](https://github.com/devnied/EMV-NFC-Paycard-Enrollment)
 
+## Dual-Screen Different Display
+Devices that support dual-screen different display can refer to [Dual-Screen Different Display](DualScreen/DualScreenAppDevelopmentGuide.md)
+
+
 ## Q&A
 1. If using AGP 8.0+ or throw exception like `Unresolved reference: IPrinterService`, `java.lang.NullPointerException: Attempt to invoke interface method 'int net.nyx.printerservice.print.IPrinterService.printText(java.lang.String, net.nyx.printerservice.print.PrintTextFormat)' on a null object reference`
 
